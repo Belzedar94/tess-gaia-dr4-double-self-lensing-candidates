@@ -1,0 +1,4 @@
+stream,n_preselected,n_attempted,n_measurable_finite_pos_err,n_m2_ge_2p5_attempted,n_m2_ge_2p5_measurable,n_uniform_promoted,n_bh_promoted,promoted_source_ids
+Queue1_DualConj_PreBuiltLC,281,263,255,14,12,2,0,6366228404213469312;668547707285277440
+S105_S111_2026_RawFFI,39,18,18,0,0,1,0,5583084926455785728
+CH5_HighGOF_v3_EpochCorrected_RawFFI_R3Cut,15,15,14,3,3,0,0,

@@ -1,0 +1,415 @@
+{
+  "benchmark_scope": "DEDUPLICATED SINGLE-LC-PER-SECTOR MATCHED-FILTER RECOVERY BENCHMARK (NOT an end-to-end population completeness simulation). Deduplicates cached TESS light curves strictly to 1 curve per (TIC, sector) with deterministic priority SPOC > TESS-SPOC > QLP across 60 unique multi-sector TICs (>=4 unique sectors each), groups cadences strictly by unique physical conjunction integer k (even across sector boundaries), injects edge-on (i=90 deg, R1=1.0 Rsun) parabolic Agol pulses with Gaia-like period smear sigma_P = 1.5e-4 * P, and evaluates uniform branch promotion cuts (N_unique_k>=3, SNR>=5, min_LOO>=3.5, even>=2, odd>=2, frac_pos>=0.65, clean sym>=0.35 & min_dip>-5.5, opp_snr<3.0). Does NOT simulate upstream Gaia NSS selection, inclination/orbital-geometry probability, or eccentric T_peri covariance; archived with full star list (survey_recovery_stars_v4.csv) and all 900 per-trial rows (survey_recovery_trials_v4.csv) for exact offline recomputation.",
+  "rng_seed": 0,
+  "product_priority": [
+    "spoc",
+    "tess-spoc",
+    "qlp"
+  ],
+  "n_unique_stars": 60,
+  "n_signal_trials": 720,
+  "n_zero_signal_null_trials": 180,
+  "zero_signal_null_summary": {
+    "n_ge3_unique_k": 111,
+    "n_false_promotions": 0,
+    "false_positive_rate_given_ge3": 0.0,
+    "fpr_wilson95": [
+      0.0,
+      0.0335
+    ],
+    "per_period": [
+      {
+        "m2_msun": 0.0,
+        "period_d": 15.0,
+        "is_zero_signal_null": true,
+        "h_sl_ppm": 0.0,
+        "tau_h": 2.95,
+        "n_stars_tested": 60,
+        "n_with_ge1_unique_k": 60,
+        "n_with_ge3_unique_k": 59,
+        "n_ge3_and_snr_ge_5": 2,
+        "n_full_uniform_promoted": 0,
+        "eff_given_ge3": 0.0,
+        "eff_given_ge3_wilson68": [
+          0.0,
+          0.0167
+        ],
+        "eff_given_ge3_wilson95": [
+          0.0,
+          0.0611
+        ],
+        "eff_given_all_tested": 0.0,
+        "eff_given_all_wilson95": [
+          0.0,
+          0.0602
+        ]
+      },
+      {
+        "m2_msun": 0.0,
+        "period_d": 50.0,
+        "is_zero_signal_null": true,
+        "h_sl_ppm": 0.0,
+        "tau_h": 4.4,
+        "n_stars_tested": 60,
+        "n_with_ge1_unique_k": 59,
+        "n_with_ge3_unique_k": 38,
+        "n_ge3_and_snr_ge_5": 1,
+        "n_full_uniform_promoted": 0,
+        "eff_given_ge3": 0.0,
+        "eff_given_ge3_wilson68": [
+          0.0,
+          0.0256
+        ],
+        "eff_given_ge3_wilson95": [
+          0.0,
+          0.0918
+        ],
+        "eff_given_all_tested": 0.0,
+        "eff_given_all_wilson95": [
+          0.0,
+          0.0602
+        ]
+      },
+      {
+        "m2_msun": 0.0,
+        "period_d": 150.0,
+        "is_zero_signal_null": true,
+        "h_sl_ppm": 0.0,
+        "tau_h": 6.35,
+        "n_stars_tested": 60,
+        "n_with_ge1_unique_k": 37,
+        "n_with_ge3_unique_k": 14,
+        "n_ge3_and_snr_ge_5": 0,
+        "n_full_uniform_promoted": 0,
+        "eff_given_ge3": 0.0,
+        "eff_given_ge3_wilson68": [
+          0.0,
+          0.0667
+        ],
+        "eff_given_ge3_wilson95": [
+          0.0,
+          0.2153
+        ],
+        "eff_given_all_tested": 0.0,
+        "eff_given_all_wilson95": [
+          0.0,
+          0.0602
+        ]
+      }
+    ]
+  },
+  "signal_grid": [
+    {
+      "m2_msun": 1.0,
+      "period_d": 15.0,
+      "is_zero_signal_null": false,
+      "h_sl_ppm": 547.6,
+      "tau_h": 3.55,
+      "n_stars_tested": 60,
+      "n_with_ge1_unique_k": 60,
+      "n_with_ge3_unique_k": 58,
+      "n_ge3_and_snr_ge_5": 11,
+      "n_full_uniform_promoted": 5,
+      "eff_given_ge3": 0.0862,
+      "eff_given_ge3_wilson68": [
+        0.056,
+        0.1304
+      ],
+      "eff_given_ge3_wilson95": [
+        0.0374,
+        0.1864
+      ],
+      "eff_given_all_tested": 0.0833,
+      "eff_given_all_wilson95": [
+        0.0361,
+        0.1807
+      ]
+    },
+    {
+      "m2_msun": 1.0,
+      "period_d": 50.0,
+      "is_zero_signal_null": false,
+      "h_sl_ppm": 1221.9,
+      "tau_h": 5.31,
+      "n_stars_tested": 60,
+      "n_with_ge1_unique_k": 59,
+      "n_with_ge3_unique_k": 33,
+      "n_ge3_and_snr_ge_5": 16,
+      "n_full_uniform_promoted": 8,
+      "eff_given_ge3": 0.2424,
+      "eff_given_ge3_wilson68": [
+        0.1761,
+        0.3239
+      ],
+      "eff_given_ge3_wilson95": [
+        0.1283,
+        0.4102
+      ],
+      "eff_given_all_tested": 0.1333,
+      "eff_given_all_wilson95": [
+        0.0691,
+        0.2417
+      ]
+    },
+    {
+      "m2_msun": 1.0,
+      "period_d": 150.0,
+      "is_zero_signal_null": false,
+      "h_sl_ppm": 2541.6,
+      "tau_h": 7.66,
+      "n_stars_tested": 60,
+      "n_with_ge1_unique_k": 37,
+      "n_with_ge3_unique_k": 9,
+      "n_ge3_and_snr_ge_5": 8,
+      "n_full_uniform_promoted": 8,
+      "eff_given_ge3": 0.8889,
+      "eff_given_ge3_wilson68": [
+        0.7433,
+        0.9567
+      ],
+      "eff_given_ge3_wilson95": [
+        0.565,
+        0.9801
+      ],
+      "eff_given_all_tested": 0.1333,
+      "eff_given_all_wilson95": [
+        0.0691,
+        0.2417
+      ]
+    },
+    {
+      "m2_msun": 2.5,
+      "period_d": 15.0,
+      "is_zero_signal_null": false,
+      "h_sl_ppm": 1649.7,
+      "tau_h": 2.95,
+      "n_stars_tested": 60,
+      "n_with_ge1_unique_k": 60,
+      "n_with_ge3_unique_k": 60,
+      "n_ge3_and_snr_ge_5": 32,
+      "n_full_uniform_promoted": 12,
+      "eff_given_ge3": 0.2,
+      "eff_given_ge3_wilson68": [
+        0.1535,
+        0.2564
+      ],
+      "eff_given_ge3_wilson95": [
+        0.1183,
+        0.3178
+      ],
+      "eff_given_all_tested": 0.2,
+      "eff_given_all_wilson95": [
+        0.1183,
+        0.3178
+      ]
+    },
+    {
+      "m2_msun": 2.5,
+      "period_d": 50.0,
+      "is_zero_signal_null": false,
+      "h_sl_ppm": 3681.2,
+      "tau_h": 4.4,
+      "n_stars_tested": 60,
+      "n_with_ge1_unique_k": 57,
+      "n_with_ge3_unique_k": 30,
+      "n_ge3_and_snr_ge_5": 25,
+      "n_full_uniform_promoted": 3,
+      "eff_given_ge3": 0.1,
+      "eff_given_ge3_wilson68": [
+        0.0575,
+        0.1683
+      ],
+      "eff_given_ge3_wilson95": [
+        0.0346,
+        0.2562
+      ],
+      "eff_given_all_tested": 0.05,
+      "eff_given_all_wilson95": [
+        0.0171,
+        0.137
+      ]
+    },
+    {
+      "m2_msun": 2.5,
+      "period_d": 150.0,
+      "is_zero_signal_null": false,
+      "h_sl_ppm": 7657.1,
+      "tau_h": 6.35,
+      "n_stars_tested": 60,
+      "n_with_ge1_unique_k": 40,
+      "n_with_ge3_unique_k": 9,
+      "n_ge3_and_snr_ge_5": 8,
+      "n_full_uniform_promoted": 3,
+      "eff_given_ge3": 0.3333,
+      "eff_given_ge3_wilson68": [
+        0.2,
+        0.5
+      ],
+      "eff_given_ge3_wilson95": [
+        0.1206,
+        0.6458
+      ],
+      "eff_given_all_tested": 0.05,
+      "eff_given_all_wilson95": [
+        0.0171,
+        0.137
+      ]
+    },
+    {
+      "m2_msun": 5.0,
+      "period_d": 15.0,
+      "is_zero_signal_null": false,
+      "h_sl_ppm": 3948.7,
+      "tau_h": 2.46,
+      "n_stars_tested": 60,
+      "n_with_ge1_unique_k": 60,
+      "n_with_ge3_unique_k": 60,
+      "n_ge3_and_snr_ge_5": 38,
+      "n_full_uniform_promoted": 16,
+      "eff_given_ge3": 0.2667,
+      "eff_given_ge3_wilson68": [
+        0.2137,
+        0.3272
+      ],
+      "eff_given_ge3_wilson95": [
+        0.1713,
+        0.3901
+      ],
+      "eff_given_all_tested": 0.2667,
+      "eff_given_all_wilson95": [
+        0.1713,
+        0.3901
+      ]
+    },
+    {
+      "m2_msun": 5.0,
+      "period_d": 50.0,
+      "is_zero_signal_null": false,
+      "h_sl_ppm": 8811.4,
+      "tau_h": 3.68,
+      "n_stars_tested": 60,
+      "n_with_ge1_unique_k": 59,
+      "n_with_ge3_unique_k": 39,
+      "n_ge3_and_snr_ge_5": 28,
+      "n_full_uniform_promoted": 6,
+      "eff_given_ge3": 0.1538,
+      "eff_given_ge3_wilson68": [
+        0.1048,
+        0.2202
+      ],
+      "eff_given_ge3_wilson95": [
+        0.0725,
+        0.2973
+      ],
+      "eff_given_all_tested": 0.1,
+      "eff_given_all_wilson95": [
+        0.0466,
+        0.2015
+      ]
+    },
+    {
+      "m2_msun": 5.0,
+      "period_d": 150.0,
+      "is_zero_signal_null": false,
+      "h_sl_ppm": 18328.4,
+      "tau_h": 5.31,
+      "n_stars_tested": 60,
+      "n_with_ge1_unique_k": 41,
+      "n_with_ge3_unique_k": 14,
+      "n_ge3_and_snr_ge_5": 14,
+      "n_full_uniform_promoted": 9,
+      "eff_given_ge3": 0.6429,
+      "eff_given_ge3_wilson68": [
+        0.5092,
+        0.7574
+      ],
+      "eff_given_ge3_wilson95": [
+        0.3876,
+        0.8366
+      ],
+      "eff_given_all_tested": 0.15,
+      "eff_given_all_wilson95": [
+        0.081,
+        0.2611
+      ]
+    },
+    {
+      "m2_msun": 10.0,
+      "period_d": 15.0,
+      "is_zero_signal_null": false,
+      "h_sl_ppm": 9665.7,
+      "tau_h": 2.01,
+      "n_stars_tested": 60,
+      "n_with_ge1_unique_k": 60,
+      "n_with_ge3_unique_k": 60,
+      "n_ge3_and_snr_ge_5": 48,
+      "n_full_uniform_promoted": 16,
+      "eff_given_ge3": 0.2667,
+      "eff_given_ge3_wilson68": [
+        0.2137,
+        0.3272
+      ],
+      "eff_given_ge3_wilson95": [
+        0.1713,
+        0.3901
+      ],
+      "eff_given_all_tested": 0.2667,
+      "eff_given_all_wilson95": [
+        0.1713,
+        0.3901
+      ]
+    },
+    {
+      "m2_msun": 10.0,
+      "period_d": 50.0,
+      "is_zero_signal_null": false,
+      "h_sl_ppm": 21568.5,
+      "tau_h": 3.01,
+      "n_stars_tested": 60,
+      "n_with_ge1_unique_k": 60,
+      "n_with_ge3_unique_k": 32,
+      "n_ge3_and_snr_ge_5": 27,
+      "n_full_uniform_promoted": 5,
+      "eff_given_ge3": 0.1562,
+      "eff_given_ge3_wilson68": [
+        0.1026,
+        0.2307
+      ],
+      "eff_given_ge3_wilson95": [
+        0.0686,
+        0.3175
+      ],
+      "eff_given_all_tested": 0.0833,
+      "eff_given_all_wilson95": [
+        0.0361,
+        0.1807
+      ]
+    },
+    {
+      "m2_msun": 10.0,
+      "period_d": 150.0,
+      "is_zero_signal_null": false,
+      "h_sl_ppm": 44864.3,
+      "tau_h": 4.34,
+      "n_stars_tested": 60,
+      "n_with_ge1_unique_k": 40,
+      "n_with_ge3_unique_k": 11,
+      "n_ge3_and_snr_ge_5": 10,
+      "n_full_uniform_promoted": 5,
+      "eff_given_ge3": 0.4545,
+      "eff_given_ge3_wilson68": [
+        0.3145,
+        0.6021
+      ],
+      "eff_given_ge3_wilson95": [
+        0.2127,
+        0.7199
+      ],
+      "eff_given_all_tested": 0.0833,
+      "eff_given_all_wilson95": [
+        0.0361,
+        0.1807
+      ]
+    }
+  ]
+}

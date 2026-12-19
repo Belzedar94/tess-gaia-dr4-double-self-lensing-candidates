@@ -1,0 +1,106 @@
+{
+  "tic_id": "340846891",
+  "source_id": "6366228404213469312",
+  "M2_msun": 1.0152,
+  "period_d": 32.326387,
+  "n_cached_lc_files": 10,
+  "median_sector_ls_rot_amp_ppm": 8605.7,
+  "median_sector_p95_ptp_ppm": 32841.6,
+  "conj90_zero_shift_linear": {
+    "n_cyc": 8,
+    "n_pos": 5,
+    "mean_ppm": 634.3,
+    "err_ppm": 63.2,
+    "snr": 10.04
+  },
+  "conj90_zero_shift_quadratic": {
+    "n_cyc": 8,
+    "n_pos": 5,
+    "mean_ppm": 231.9,
+    "err_ppm": 59.4,
+    "snr": 3.9
+  },
+  "per_sector_variability": [
+    {
+      "sector": 13,
+      "n_pts": 1183,
+      "mad_ppm": 7166.1,
+      "p95_ptp_ppm": 32080.4,
+      "ls_period_d": 8.044,
+      "ls_amp_ppm": 7562.9
+    },
+    {
+      "sector": 27,
+      "n_pts": 3291,
+      "mad_ppm": 9239.7,
+      "p95_ptp_ppm": 37280.6,
+      "ls_period_d": 17.957,
+      "ls_amp_ppm": 9388.3
+    },
+    {
+      "sector": 39,
+      "n_pts": 3543,
+      "mad_ppm": 9304.5,
+      "p95_ptp_ppm": 33602.7,
+      "ls_period_d": 1.993,
+      "ls_amp_ppm": 8380.6
+    },
+    {
+      "sector": 66,
+      "n_pts": 10817,
+      "mad_ppm": 9377.4,
+      "p95_ptp_ppm": 29758.5,
+      "ls_period_d": 11.887,
+      "ls_amp_ppm": 8830.8
+    },
+    {
+      "sector": 67,
+      "n_pts": 8990,
+      "mad_ppm": 7380.0,
+      "p95_ptp_ppm": 30888.0,
+      "ls_period_d": 10.22,
+      "ls_amp_ppm": 7886.6
+    },
+    {
+      "sector": 93,
+      "n_pts": 9587,
+      "mad_ppm": 6823.9,
+      "p95_ptp_ppm": 30826.8,
+      "ls_period_d": 12.623,
+      "ls_amp_ppm": 7633.8
+    },
+    {
+      "sector": 94,
+      "n_pts": 9034,
+      "mad_ppm": 15272.8,
+      "p95_ptp_ppm": 307136.1,
+      "ls_period_d": 14.01,
+      "ls_amp_ppm": 47811.6
+    },
+    {
+      "sector": 100,
+      "n_pts": 8064,
+      "mad_ppm": 27124.5,
+      "p95_ptp_ppm": 68242.8,
+      "ls_period_d": 14.01,
+      "ls_amp_ppm": 28277.9
+    },
+    {
+      "sector": 101,
+      "n_pts": 9251,
+      "mad_ppm": 7450.5,
+      "p95_ptp_ppm": 181530.8,
+      "ls_period_d": 14.01,
+      "ls_amp_ppm": 27291.9
+    },
+    {
+      "sector": 102,
+      "n_pts": 8260,
+      "mad_ppm": 8663.0,
+      "p95_ptp_ppm": 29130.5,
+      "ls_period_d": 1.997,
+      "ls_amp_ppm": 8009.0
+    }
+  ],
+  "adjudication_status": "RETAINED_AS_UNADJUDICATED_NON_BH_Q1_SURVIVOR"
+}

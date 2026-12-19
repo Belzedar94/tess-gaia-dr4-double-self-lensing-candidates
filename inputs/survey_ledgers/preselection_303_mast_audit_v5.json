@@ -1,0 +1,25 @@
+{
+  "utc_completed": "2026-12-19T02:19:19Z",
+  "n_unique_gaia_ids": 303,
+  "mast_api_endpoint": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra={ra}&dec={dec}&radius=0m",
+  "mast_status_counts": {
+    "ok_sectors": 302,
+    "ok_empty": 1
+  },
+  "final_status_counts": {
+    "MEASURABLE": 271,
+    "NO_PUBLIC_FFI_RELEASE_S105_111": 8,
+    "NO_CONJ_OVERLAPPING_PREBUILT_LC": 8,
+    "ROW_PRESENT_NO_FINITE_ERROR": 8,
+    "FITS_PRESENT_ZERO_VALID_CYCLES": 6,
+    "NO_TESS_CONJ_OVERLAP": 1,
+    "NO_TESS_SECTOR_COVERAGE": 1
+  },
+  "n_empty_mast_sectors_available": 0,
+  "n_empty_discarded_sectors_reason": 0,
+  "branch_ledger_sha256": {
+    "q1_dual_conj_265.csv": "3306215827fdd449a1f5907bb938c2dc295f44181430e062d533c01fe58de474",
+    "s105_111_2026_18.csv": "b1c1ce5f5a0622641cf69cd4b78192e6fc2a3011c8e6748efd11c4b50f369fce",
+    "ch5_highgof_v3_corrected.csv": "f4691df299afafa42b5cd624a660bff75e867da98daf09a12c844e3bb974aae3"
+  }
+}

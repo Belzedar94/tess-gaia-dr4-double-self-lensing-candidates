@@ -1,0 +1,1407 @@
+{
+  "utc_timestamp": "2026-12-19T02:15:15Z",
+  "vizier_parser_negative_selftests": {
+    "empty_body_200": "service_error",
+    "html_outage_200": "service_error",
+    "info_overflow_200": "service_error",
+    "live_invalid_IX70_xmm4d14s": "service_error"
+  },
+  "endpoints": {
+    "skydex_hunt": {
+      "url": "https://skydex.org/hunts.txt?id=self-lensing-bh-tess",
+      "utc": "2026-12-19T02:15:15Z",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "control_identity": "self-lensing-bh-tess",
+      "pos_ctrl_hit": true,
+      "sha256": "8a44220a1a56c23ac49e5ce3d878dad3f515646de1f99706ffbdeb19e5c7f691",
+      "hits_A_in_hunt_page": [],
+      "hits_B_in_hunt_page": [],
+      "linked_hunt_docs_checked": [
+        {
+          "url": "https://skydex.org/cross-dataset-self-lensing-bh-null.md",
+          "http_status": 200,
+          "sha256": "6e2e106f97321768830379480b4bfa9a778d58cf747d24b33c4acaef4c2209de",
+          "hits_A": [],
+          "hits_B": []
+        },
+        {
+          "url": "https://skydex.org/gaia-bh4-self-lensing-times.md",
+          "http_status": 200,
+          "sha256": "bdf0701b895d6541d0db5b78aa75a91c5bf7bb699ff0695f0659ad7847b618f4",
+          "hits_A": [],
+          "hits_B": []
+        },
+        {
+          "url": "https://skydex.org/gaia-dr4-tess-cycles57-competing-model-slb-audit.md",
+          "http_status": 200,
+          "sha256": "aef2a0640d2591a3b302ca202fe09500414686c5c724771cb0e3812c165458e0",
+          "hits_A": [],
+          "hits_B": []
+        },
+        {
+          "url": "https://skydex.org/gaia-dr4-tess-self-lensing-bh-null.md",
+          "http_status": 200,
+          "sha256": "ea6c1b271db657a5d79899ec26a954fd11ed5c3044766dde82fabddc3e8397f5",
+          "hits_A": [],
+          "hits_B": []
+        },
+        {
+          "url": "https://skydex.org/gaia-dr4-tess-whole-sky-self-lensing-bh-null.md",
+          "http_status": 200,
+          "sha256": "5006caee744ffd34a58899773a71e5282fe5e1ed393b65d3492f2036b407bffc",
+          "hits_A": [],
+          "hits_B": []
+        }
+      ]
+    },
+    "skydex_llms": {
+      "url": "https://skydex.org/llms.txt",
+      "utc": "2026-12-19T02:15:15Z",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "control_identity": "skydex",
+      "len": 512373,
+      "sha256": "97a8917fa7ea613776d27920adf15485ee1df4a085e48a2e8095466afeb546dd",
+      "hits_A": [
+        "6936"
+      ],
+      "hits_B": []
+    },
+    "github_main": {
+      "url": "https://api.github.com/repos/macrogrants/skydex/commits/main",
+      "utc": "2026-12-19T02:15:15Z",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "control_identity": "main_head_sha",
+      "sha": "c4d66bc464f6ee092ca6f15c5d82b10cc9f07fbb",
+      "sha256": "0cda6a7ed61a36815dab140b4da5acb490b8a3ec3e48cd62ac88475fb7ff2c3a"
+    },
+    "github_open_prs": {
+      "urls": [
+        "https://api.github.com/repos/macrogrants/skydex/pulls?state=open&per_page=100&page=1"
+      ],
+      "utc": "2026-12-19T02:15:15Z",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "control_identity": "macrogrants/skydex open PR list",
+      "n_open_prs": 2,
+      "hits_A": [],
+      "hits_B": [],
+      "full_open_pr_inventory": [
+        {
+          "number": 2304,
+          "title": "Add finding: HD 70573 b \u2014 Gaia DR4 epochs inconsistent with the proposed 852-day companion (hunt gaia-dr4-known-exoplanet-astrometry)",
+          "created_at": "2026-12-19T00:01:39Z"
+        },
+        {
+          "number": 2176,
+          "title": "Add finding: Gaia DR4 2193239588173870464 (2+2 quadruple candidate)",
+          "created_at": "2026-12-18T04:11:30Z"
+        }
+      ]
+    }
+  },
+  "gams_tap": {
+    "gams_dr4.main": {
+      "url": "https://tap.gams-triage.org/tap/sync",
+      "utc": "2026-12-19T02:15:15Z",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "control_identity": "668547707285277440 & 5583084926455785728",
+      "query": "SELECT * FROM gams_dr4.main WHERE source_id IN (668547707285277440, 5583084926455785728)",
+      "resp_sha256": "d6a5766a30ea0e39a1dfb224d79c4c5f22b7e66f970c3121f07a0348396ccd5f",
+      "n_rows": 2,
+      "rows": [
+        {
+          "source_id": "668547707285277440",
+          "ra": 117.99048135276021,
+          "dec": 18.12637641570331,
+          "l": 202.8105932367989,
+          "b": 21.262707944888827,
+          "phot_g_mean_mag": 13.032156944274902,
+          "bp_rp": 1.533421516418457,
+          "ruwe": null,
+          "ipd_frac_multi_peak": 0.0,
+          "ipd_gof_harmonic_amplitude": null
+        },
+        {
+          "source_id": "5583084926455785728",
+          "ra": 102.07364220091273,
+          "dec": -33.017858286790904,
+          "l": 242.708360474966,
+          "b": -14.992978095016488,
+          "phot_g_mean_mag": 13.080230712890625,
+          "bp_rp": 0.8981685638427734,
+          "ruwe": null,
+          "ipd_frac_multi_peak": 0.0,
+          "ipd_gof_harmonic_amplitude": null
+        }
+      ]
+    },
+    "gams_dr4.orbits": {
+      "url": "https://tap.gams-triage.org/tap/sync",
+      "utc": "2026-12-19T02:15:15Z",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "control_identity": "668547707285277440 & 5583084926455785728",
+      "query": "SELECT * FROM gams_dr4.orbits WHERE source_id IN (668547707285277440, 5583084926455785728)",
+      "resp_sha256": "90d115f969a6536847021000f1d951f6e9262c065e49dd09d3376f31dd83d90b",
+      "n_rows": 3,
+      "rows": [
+        {
+          "source_id": "668547707285277440",
+          "nss_solution_type": "Orbital",
+          "main_solution": "True",
+          "bit_index": 8191.0,
+          "period": 10.299233402610676,
+          "eccentricity": 0.0877001287367878,
+          "eccentricity_error": 0.09529418498277664,
+          "parallax_nss": 7.1720326205234395,
+          "tentative_parallax_bias": -0.06586501078467732,
+          "parallax_corrected": 7.237897631308117,
+          "parallax_error": 0.016493702307343483,
+          "significance": 27.553932189941406,
+          "goodness_of_fit": 1.6724507808685303,
+          "flags": 5.460614548186726e+16,
+          "gamma": 0.7159804580405621,
+          "sigma_gamma": 0.025922342630896315,
+          "q_dr3_significance": "False",
+          "q_dr3_parallax": "False",
+          "q_dr3_eccentricity": "False",
+          "q_dr3_all": "False",
+          "q_flags_no_fit_warning": "True",
+          "q_nss41_gof": "True",
+          "q_nss41_eccentricity": "True",
+          "q_nss41_significance": "True",
+          "q_nss41_parallax": "True",
+          "q_nss41_orbit_cuts": "True",
+          "pmra": -45.36281671015897,
+          "pmra_error": 0.010022659,
+          "pmdec": -16.440124736399575,
+          "pmdec_error": 0.003980854,
+          "period_error": 0.0011787585,
+          "t_periastron": 1.0107365099886305,
+          "t_periastron_error": 1.637363,
+          "semi_major_axis": 0.48009080596193465,
+          "semi_major_axis_error": 0.017423676,
+          "inclination": 92.54737911504643,
+          "inclination_error": 1.128206,
+          "arg_periastron": 42.76351364552155,
+          "arg_periastron_error": 56.320843,
+          "pos_ascending_node": 101.24379848645751,
+          "pos_ascending_node_error": 1.8194456,
+          "a_thiele_innes": null,
+          "a_thiele_innes_error": null,
+          "b_thiele_innes": null,
+          "b_thiele_innes_error": null,
+          "f_thiele_innes": null,
+          "f_thiele_innes_error": null,
+          "g_thiele_innes": null,
+          "g_thiele_innes_error": null,
+          "semi_amplitude_primary": null,
+          "semi_amplitude_primary_error": null,
+          "center_of_mass_velocity": null,
+          "center_of_mass_velocity_error": null,
+          "astrometric_jitter": 0.019563107,
+          "astrometric_jitter_error": null
+        },
+        {
+          "source_id": "668547707285277440",
+          "nss_solution_type": "OrbitalAlternative",
+          "main_solution": "False",
+          "bit_index": 262143.0,
+          "period": 10.299235127727934,
+          "eccentricity": 0.08770844680090693,
+          "eccentricity_error": 0.0849064290523529,
+          "parallax_nss": 7.171882616192614,
+          "tentative_parallax_bias": -0.06586501078467732,
+          "parallax_corrected": 7.237747626977292,
+          "parallax_error": 0.014598418027162552,
+          "significance": 29.79653549194336,
+          "goodness_of_fit": null,
+          "flags": 0.0,
+          "gamma": 0.7161038278749423,
+          "sigma_gamma": 0.023977006130346187,
+          "q_dr3_significance": "False",
+          "q_dr3_parallax": "False",
+          "q_dr3_eccentricity": "False",
+          "q_dr3_all": "False",
+          "q_flags_no_fit_warning": "True",
+          "q_nss41_gof": "False",
+          "q_nss41_eccentricity": "True",
+          "q_nss41_significance": "True",
+          "q_nss41_parallax": "True",
+          "q_nss41_orbit_cuts": "False",
+          "pmra": -45.36272303512762,
+          "pmra_error": 0.008985922,
+          "pmdec": -16.44020102261996,
+          "pmdec_error": 0.0037072722,
+          "period_error": 0.0010282866,
+          "t_periastron": 1.0398946182217124,
+          "t_periastron_error": 1.6210777,
+          "semi_major_axis": 0.4801636319947505,
+          "semi_major_axis_error": 0.016114747,
+          "inclination": 92.53836388204532,
+          "inclination_error": 1.0545397,
+          "arg_periastron": 43.77851773245245,
+          "arg_periastron_error": 55.762848,
+          "pos_ascending_node": 101.20177102038394,
+          "pos_ascending_node_error": 1.628071,
+          "a_thiele_innes": -0.05291633851134836,
+          "a_thiele_innes_error": 0.08242087,
+          "b_thiele_innes": 0.34294113993637404,
+          "b_thiele_innes_error": 0.3108795,
+          "f_thiele_innes": 0.07959875801500785,
+          "f_thiele_innes_error": 0.047632106,
+          "g_thiele_innes": -0.32290031629688487,
+          "g_thiele_innes_error": 0.33802056,
+          "semi_amplitude_primary": null,
+          "semi_amplitude_primary_error": null,
+          "center_of_mass_velocity": null,
+          "center_of_mass_velocity_error": null,
+          "astrometric_jitter": 0.0129515035,
+          "astrometric_jitter_error": 0.008368048
+        },
+        {
+          "source_id": "5583084926455785728",
+          "nss_solution_type": "AstroSpectroSB1",
+          "main_solution": "True",
+          "bit_index": 32767.0,
+          "period": 16.618988943414085,
+          "eccentricity": 0.003920943551541697,
+          "eccentricity_error": 0.016285855323076248,
+          "parallax_nss": 2.305258374352331,
+          "tentative_parallax_bias": -0.06447157464606783,
+          "parallax_corrected": 2.369729948998399,
+          "parallax_error": 0.006659962702542543,
+          "significance": 28.816253662109375,
+          "goodness_of_fit": -0.36960384249687195,
+          "flags": 0.0,
+          "gamma": 0.7386536447902989,
+          "sigma_gamma": 0.025397378185885073,
+          "q_dr3_significance": "False",
+          "q_dr3_parallax": "False",
+          "q_dr3_eccentricity": "False",
+          "q_dr3_all": "False",
+          "q_flags_no_fit_warning": "True",
+          "q_nss41_gof": "True",
+          "q_nss41_eccentricity": "True",
+          "q_nss41_significance": "True",
+          "q_nss41_parallax": "True",
+          "q_nss41_orbit_cuts": "True",
+          "pmra": 5.551474686167808,
+          "pmra_error": 0.003584525,
+          "pmdec": 30.069310249886318,
+          "pmdec_error": 0.0038513085,
+          "period_error": 0.0012382432,
+          "t_periastron": 7.484069539577378,
+          "t_periastron_error": 12.796837,
+          "semi_major_axis": 0.22309129196861777,
+          "semi_major_axis_error": 0.0077418564,
+          "inclination": 93.88440962392839,
+          "inclination_error": 2.0588963,
+          "arg_periastron": 237.4605554291484,
+          "arg_periastron_error": 277.0849,
+          "pos_ascending_node": 269.71714848304924,
+          "pos_ascending_node_error": 2.163411,
+          "a_thiele_innes": null,
+          "a_thiele_innes_error": null,
+          "b_thiele_innes": null,
+          "b_thiele_innes_error": null,
+          "f_thiele_innes": null,
+          "f_thiele_innes_error": null,
+          "g_thiele_innes": null,
+          "g_thiele_innes_error": null,
+          "semi_amplitude_primary": 62.60625115210705,
+          "semi_amplitude_primary_error": 1.0424763,
+          "center_of_mass_velocity": -13.992163850359375,
+          "center_of_mass_velocity_error": 0.8026998,
+          "astrometric_jitter": 0.015435988,
+          "astrometric_jitter_error": null
+        }
+      ]
+    },
+    "gams_dr4.derived_nss": {
+      "url": "https://tap.gams-triage.org/tap/sync",
+      "utc": "2026-12-19T02:15:15Z",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "control_identity": "668547707285277440 & 5583084926455785728",
+      "query": "SELECT * FROM gams_dr4.derived_nss WHERE source_id IN (668547707285277440, 5583084926455785728)",
+      "resp_sha256": "120d3eac356ad085789a8096986b8623aa04a7a880666ec8f02d2cab75abcbe4",
+      "n_rows": 3,
+      "rows": [
+        {
+          "source_id": "668547707285277440",
+          "nss_solution_type": "Orbital",
+          "recipe": "nss",
+          "amrf": 0.8349839443757232,
+          "sigma_amrf": 0.030742163318708528,
+          "q_min": 1.5643240870540411,
+          "sigma_q_min": 0.09707350841681747,
+          "p_ms": 3.6447873906443235e-49,
+          "p_tr": 1.9170518633759664e-16,
+          "fraction_outside": 0.0,
+          "status": "ok"
+        },
+        {
+          "source_id": "668547707285277440",
+          "nss_solution_type": "OrbitalAlternative",
+          "recipe": "nss",
+          "amrf": 0.835127819574789,
+          "sigma_amrf": 0.028514385756111215,
+          "q_min": 1.5647784414593418,
+          "sigma_q_min": 0.09005655502110115,
+          "p_ms": 7.106943940517192e-57,
+          "p_tr": 1.1438531653599868e-18,
+          "fraction_outside": 0.0,
+          "status": "ok"
+        },
+        {
+          "source_id": "5583084926455785728",
+          "nss_solution_type": "AstroSpectroSB1",
+          "recipe": "nss",
+          "amrf": 0.7590213408144426,
+          "sigma_amrf": 0.0334020429902622,
+          "q_min": 1.3364778509949466,
+          "sigma_q_min": 0.09506630192584135,
+          "p_ms": 5.9572477389186705e-34,
+          "p_tr": 0.00021670591785884387,
+          "fraction_outside": 0.0,
+          "status": "ok"
+        }
+      ]
+    }
+  },
+  "simbad_audit": {
+    "pos_ctrl_Vega": {
+      "url": "https://simbad.cds.unistra.fr/simbad/sim-tap/sync?request=doQuery&lang=adql&format=csv&query=SELECT+TOP+10+main_id%2Cra%2Cdec%2Cotype%2Cnbref+FROM+basic+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C279.23473%2C38.78369%2C0.00556%29%29",
+      "utc": "2026-12-19T02:15:15Z",
+      "http_status": 404,
+      "semantic_status": "service_error",
+      "control_identity": "Vega (* alf Lyr)",
+      "mirror": "https://simbad.cds.unistra.fr/simbad/sim-tap/sync",
+      "query": "SELECT TOP 10 main_id,ra,dec,otype,nbref FROM basic WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',279.23473,38.78369,0.00556))",
+      "error": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex, nofo",
+      "n_rows": null,
+      "rows": []
+    },
+    "mirror_used": "https://simbad.cds.unistra.fr/simbad/sim-tap/sync",
+    "resolved_with_vega_positive_control": false
+  },
+  "xmm_xray_check_A": {
+    "4XMM_DR13_slim": {
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "info_errors": [],
+      "n_rows": 1,
+      "has_hit": true,
+      "resp_sha256": "b0b3e2f2e1a506391fd0aef97aba78a55c2b797ba172c876f1e64d1f32e1e6c5",
+      "rows": [
+        {
+          "4XMM": "J075157.6+180734",
+          "RA_ICRS": "117.990117",
+          "DE_ICRS": "+18.126340",
+          "srcML": "1.78624e+01",
+          "Flux8": "9.46387e-15",
+          "e_Flux8": "9.74321e-15",
+          "HR1": "0.644128",
+          "HR2": "-0.591902",
+          "HR3": "-0.336947",
+          "HR4": "-0.106077",
+          "ext": "0.000000",
+          "V": "0",
+          "S": "0",
+          "Nd": "1",
+          "uIRAP": "http://xmm-catalog.irap.omp.eu/source/201111003010054/",
+          "xcatDB": "xcatDB"
+        }
+      ],
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IX/69/xmm4d13s&-c=117.990717+18.126459&-c.rs=15&-out.max=5",
+      "utc": "2026-12-19T02:15:15Z",
+      "catalog": "IX/69/xmm4d13s",
+      "search_radius": "-c.rs=15"
+    },
+    "2XMMi_DR3_slim": {
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "info_errors": [],
+      "n_rows": 1,
+      "has_hit": true,
+      "resp_sha256": "16a3b0f4a616fae769eb3d0d27ab1bd83f984ba41c31eb0015d5d4ced9bf95fb",
+      "rows": [
+        {
+          "2XMMi": "2XMM J075157.7+180733",
+          "RAJ2000": "117.9905",
+          "DEJ2000": "+18.1261",
+          "srcML": "2.02e+01",
+          "Flux8": "1.8423e-14",
+          "e_Flux8": "1.37e-14",
+          "HR1": "0.589",
+          "HR2": "-0.511",
+          "HR3": "0.242",
+          "HR4": "-0.191",
+          "ext": "0.0",
+          "V": "0",
+          "S": "0",
+          "Nd": "1",
+          "f1": "1",
+          "xcatDB": "xcatDB",
+          "LEDAS": "LEDAS"
+        }
+      ],
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IX/41/xmm2ir3s&-c=117.990717+18.126459&-c.rs=15&-out.max=5",
+      "utc": "2026-12-19T02:15:15Z",
+      "catalog": "IX/41/xmm2ir3s",
+      "search_radius": "-c.rs=15"
+    },
+    "4XMM_DR13_obs_summary_15arcmin": {
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "info_errors": [],
+      "n_rows": 1,
+      "has_hit": true,
+      "resp_sha256": "5353d50d223360e51977ad877513fe36923d0a24896508222b33375ede82442e",
+      "rows": [
+        {
+          "Rev": "0149",
+          "ObsID": "0111100301",
+          "iODF": "004",
+          "RAJ2000": "117.775917",
+          "DEJ2000": "+18.153528",
+          "PApnt": "101.480431",
+          "Target": "PSR J0751+18"
+        }
+      ],
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IX/69/summary&-c=117.990717+18.126459&-c.rm=15&-out.max=5",
+      "utc": "2026-12-19T02:15:15Z",
+      "catalog": "IX/69/summary",
+      "search_radius": "-c.rm=15"
+    },
+    "invalid_IX70_xmm4d14s_neg_ctrl": {
+      "http_status": 200,
+      "semantic_status": "service_error",
+      "info_errors": [
+        "#INFO\tError=Table 'xmm4d14s' does not exist in catalog: IX/70"
+      ],
+      "n_rows": null,
+      "has_hit": null,
+      "resp_sha256": "5c2f062d75f0e0b705604745f5a81dd80849571c399c1cdb7071e5b63394e079",
+      "rows": [],
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IX/70/xmm4d14s&-c=117.990717+18.126459&-c.rs=15&-out.max=5",
+      "utc": "2026-12-19T02:15:15Z",
+      "catalog": "IX/70/xmm4d14s",
+      "search_radius": "-c.rs=15"
+    },
+    "4XMM_DR14_status": {
+      "semantic_status": "not_mirrored_on_vizier_IX_unchecked",
+      "note": "4XMM-DR14 is not indexed under VizieR IX/70 (IX/70 is Chandra CSC2); only IX/69/xmm4d13s (4XMM-DR13) and IX/41/xmm2ir3s (2XMMi-DR3) are audited via VizieR."
+    },
+    "single_epoch_finding": "Both 2XMM J075157.7+180733 (IX/41/xmm2ir3s, Nd=1) and 4XMM J075157.6+180734 (IX/69/xmm4d13s, Nd=1) originate from the SINGLE XMM-Newton observation ObsID 0111100301 (IX/69/summary within 15 arcmin), NOT two independent X-ray epochs. The faint soft flux is compatible with coronal activity and does not identify the physical emitter."
+  },
+  "literature_positive_controls": {
+    "arxiv_pos_ctrl_KOI3278": {
+      "url": "https://export.arxiv.org/api/query?search_query=all:%22KOI-3278%22&max_results=5",
+      "query": "all:%22KOI-3278%22",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "KOI-3278",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "n_rows": 4,
+      "has_hit": true,
+      "resp_sha256": "4b41883818eee1e019d50400fc51a689025a045fa84d6e34106b86c88f41bee4",
+      "matched_items": [
+        {
+          "id": "http://arxiv.org/abs/1407.6615v1",
+          "title": "The evolution of the self-lensing binary KOI-3278: evidence of extra energy sources during CE evolution",
+          "published": "2014-07-24T15:29:38Z",
+          "first_authors": [
+            "M. Zorotovic",
+            "M. R. Schreiber",
+            "S. G. Parsons"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2401.17510v2",
+          "title": "Formation of long-period post-common-envelope binaries II. Explaining the self-lensing binary KOI 3278",
+          "published": "2024-01-31T00:06:44Z",
+          "first_authors": [
+            "Diogo Belloni",
+            "Matthias R. Schreiber",
+            "Monica Zorotovic"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/1904.11063v2",
+          "title": "The Mass of the White Dwarf Companion in the Self-Lensing Binary KOI-3278: Einstein vs. Newton",
+          "published": "2019-04-24T20:48:26Z",
+          "first_authors": [
+            "Daniel A. Yahalomi",
+            "Yossi Shvartzvald",
+            "Eric Agol"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/1404.4379v1",
+          "title": "KOI-3278: A Self-Lensing Binary Star System",
+          "published": "2014-04-16T20:27:53Z",
+          "first_authors": [
+            "Ethan Kruse",
+            "Eric Agol"
+          ]
+        }
+      ]
+    },
+    "arxiv_A_Motherway": {
+      "url": "https://export.arxiv.org/api/query?search_query=all:2M07515777&max_results=5",
+      "query": "all:2M07515777",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "2M07515777 / Motherway+2026 (2601.14378)",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "n_rows": 1,
+      "has_hit": true,
+      "resp_sha256": "f5b4bcf7d8e345abf82fd233b6150239b14bb80a45b2968aca9e9ea87feddf7d",
+      "matched_items": [
+        {
+          "id": "http://arxiv.org/abs/2601.14378v2",
+          "title": "A Not-So-Compact Companion: Massive, Oversize White Dwarf in a Post-Common Envelope Eclipsing Binary",
+          "published": "2026-01-20T19:00:04Z",
+          "first_authors": [
+            "Erin M. Motherway",
+            "Evan Linck",
+            "Robert D. Mathieu"
+          ]
+        }
+      ]
+    },
+    "zenodo_Stahl_24910217": {
+      "url": "https://zenodo.org/api/records/24910217",
+      "query": "record=24910217",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "Stahl zenodo.24910217",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "record_id": 24910217,
+      "title": "Four Bright or Southern Gaia DR4 Dwarfs with Dark Companions near and above the Chandrasekhar Mass",
+      "n_rows": 1,
+      "has_hit": true,
+      "resp_sha256": "bc332fa22aa77b9a43f8fa6d0ef0c67dd2895dda9409ed0352c1b6c3753c4acc",
+      "matched_items": [
+        {
+          "id": 24910217,
+          "doi": "10.5281/zenodo.24910217",
+          "title": "Four Bright or Southern Gaia DR4 Dwarfs with Dark Companions near and above the Chandrasekhar Mass",
+          "publication_date": "2026-12-07"
+        }
+      ]
+    },
+    "zenodo_Russell_AS008_25017597": {
+      "url": "https://zenodo.org/api/records/25017597",
+      "query": "record=25017597",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "Russell AS-008 zenodo.25017597",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "record_id": 25017597,
+      "title": "8-year TESS self-lensing search of Gaia DR4 dark-companion orbits: a null result, an ephemeris test, and eclipsing low-mass companions in nss_masses (AS-008)",
+      "n_rows": 1,
+      "has_hit": true,
+      "resp_sha256": "716e9df5d9465f25bc853b67f242c8154b68815dcb651b2b3e34f9b285eb0f63",
+      "matched_items": [
+        {
+          "id": 25017597,
+          "doi": "10.5281/zenodo.25017597",
+          "title": "8-year TESS self-lensing search of Gaia DR4 dark-companion orbits: a null result, an ephemeris test, and eclipsing low-mass companions in nss_masses (AS-008)",
+          "publication_date": "2026-12-09"
+        }
+      ]
+    },
+    "zenodo_Russell_AS022_25082060": {
+      "url": "https://zenodo.org/api/records/25082060",
+      "query": "record=25082060",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "Russell AS-022 zenodo.25082060",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "record_id": 25082060,
+      "title": "A cross-modal anomaly search of 98,000 Gaia DR4 stars, and why most apparent ultra-metal-poor RVS stars are flagged binary-star fits (AS-022)",
+      "n_rows": 1,
+      "has_hit": true,
+      "resp_sha256": "31f54921528547a20c25d0f0a28baaa847ab79d6361fa6bc6d395e2fbdde54c4",
+      "matched_items": [
+        {
+          "id": 25082060,
+          "doi": "10.5281/zenodo.25082060",
+          "title": "A cross-modal anomaly search of 98,000 Gaia DR4 stars, and why most apparent ultra-metal-poor RVS stars are flagged binary-star fits (AS-022)",
+          "publication_date": "2026-12-11"
+        }
+      ]
+    },
+    "zenodo_Pieck_A_25120376": {
+      "url": "https://zenodo.org/api/records/25120376",
+      "query": "record=25120376",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "Pieck A zenodo.25120376",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "record_id": 25120376,
+      "title": "Seventeen Compact-Object Binary Candidates from Gaia DR4: Lower-Mass-Gap Flagships, Astrometric Neutron Stars, and Non-DR4-NSS White Dwarfs",
+      "n_rows": 1,
+      "has_hit": true,
+      "resp_sha256": "13b4157d0a771a51259b5d16ee184f4f1f17a8eac97b3096ea2f920b5d25245a",
+      "matched_items": [
+        {
+          "id": 25120376,
+          "doi": "10.5281/zenodo.25120376",
+          "title": "Seventeen Compact-Object Binary Candidates from Gaia DR4: Lower-Mass-Gap Flagships, Astrometric Neutron Stars, and Non-DR4-NSS White Dwarfs",
+          "publication_date": "2026-12-12"
+        }
+      ]
+    },
+    "zenodo_Pieck_B_25260040": {
+      "url": "https://zenodo.org/api/records/25260040",
+      "query": "record=25260040",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "Pieck B zenodo.25260040",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "record_id": 25260040,
+      "title": "Lower-Mass-Gap and Compact-Companion Candidates beyond Standard Gaia DR4 Two-Body Orbits: Joint Astrometric-Spectroscopic Orbit Inversion, Line-Blanketed SED Vetting, and Six False",
+      "n_rows": 1,
+      "has_hit": true,
+      "resp_sha256": "fa456ee28a3b867b94e14f914fc65963033ddf8de82f5e22d55123a00a6b8df6",
+      "matched_items": [
+        {
+          "id": 25260040,
+          "doi": "10.5281/zenodo.25260040",
+          "title": "Lower-Mass-Gap and Compact-Companion Candidates beyond Standard Gaia DR4 Two-Body Orbits: Joint Astrometric-Spectroscopic Orbit Inversion, Line-Blanketed SED Vetting, and Six False",
+          "publication_date": "2026-12-16"
+        }
+      ]
+    },
+    "zenodo_Mathur_25338322": {
+      "url": "https://zenodo.org/api/records/25338322",
+      "query": "record=25338322",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "Mathur zenodo.25338322",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "record_id": 25338322,
+      "title": "Research note: Gaia DR4 5583084926455785728 - Sun-like star with an unseen 1.3-solar-mass companion, nature open",
+      "n_rows": 1,
+      "has_hit": true,
+      "resp_sha256": "91a803dfa5a0cbe061911b7c8eb0f4883adccf1c94392acd279bc4a740ca3231",
+      "matched_items": [
+        {
+          "id": 25338322,
+          "doi": "10.5281/zenodo.25338322",
+          "title": "Research note: Gaia DR4 5583084926455785728 - Sun-like star with an unseen 1.3-solar-mass companion, nature open",
+          "publication_date": "2026-12-17"
+        }
+      ]
+    },
+    "zenodo_Spergel_BH4_24831894": {
+      "url": "https://zenodo.org/api/records/24831894",
+      "query": "record=24831894",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "Spergel BH4 zenodo.24831894",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "record_id": 24831894,
+      "title": "Code and results for: TESS Photometry of Gaia BH4: Ellipsoidal Variation, Doppler Beaming, and a Search for Self-lensing",
+      "n_rows": 1,
+      "has_hit": true,
+      "resp_sha256": "772a843caaeb78b7005b97f88b98f2d59d006f2f9edefaacb03def06d933875a",
+      "matched_items": [
+        {
+          "id": 24831894,
+          "doi": "10.5281/zenodo.24831894",
+          "title": "Code and results for: TESS Photometry of Gaia BH4: Ellipsoidal Variation, Doppler Beaming, and a Search for Self-lensing",
+          "publication_date": "2026-12-04"
+        }
+      ]
+    },
+    "crossref_pos_ctrl_KOI3278": {
+      "url": "https://api.crossref.org/works?query=KOI-3278&rows=5",
+      "query": "query=KOI-3278",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "KOI-3278",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "n_rows": 5,
+      "has_hit": true,
+      "resp_sha256": "86c9559814e561cfff8e52b7d54996c205726ffe79d6012b48836d0ffd3d3f4b",
+      "matched_items": [
+        {
+          "doi": "10.1126/science.1251999",
+          "title": "KOI-3278: A Self-Lensing Binary Star System",
+          "year": 2014
+        },
+        {
+          "doi": "10.1051/0004-6361/201424430",
+          "title": "The evolution of the self-lensing binary KOI-3278: evidence of extra energy sources during CE evolution",
+          "year": 2014
+        },
+        {
+          "doi": "10.20473/jipk.v1i2.11679",
+          "title": "Kelangsungan Hidup Ikan Koi (Cyprinus carpio koi)  yang Terinfeksi KHV (Koi herpesvirus) &lt;Br&gt;&lt;I&gt;[The Survival Of Koi Goldfish (Cyprinus carpio koi)  which Infected By KHV (Koi herpesvirus)",
+          "year": 2009
+        },
+        {
+          "doi": "10.1093/benz/9780199773787.article.b00100106",
+          "title": "Kano, Koi",
+          "year": 2011
+        },
+        {
+          "doi": "10.1079/cabicompendium.32492",
+          "title": "Marsdenia koi",
+          "year": 2017
+        }
+      ]
+    },
+    "vizier_vsx_pos_ctrl_Algol": {
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "info_errors": [],
+      "n_rows": 1,
+      "has_hit": true,
+      "resp_sha256": "a9377005bf59a5e346207db7c9bf3e4b6ebe6ffccc8732f074448befa306e2f0",
+      "rows": [
+        {
+          "OID": "26202",
+          "Name": "bet Per",
+          "V": "0",
+          "RAJ2000": "47.04221",
+          "DEJ2000": "40.95567",
+          "Type": "EA/SD",
+          "l_max": "",
+          "max": "2.090",
+          "u_max": "",
+          "n_max": "V",
+          "f_min": "",
+          "l_min": "",
+          "min": "3.300",
+          "u_min": "",
+          "n_min": "V",
+          "l_Period": "",
+          "Period": "2.867343000000",
+          "u_Period": "",
+          "Sp": "B8V+G8III"
+        }
+      ],
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B/vsx&-c=47.042219+40.955647&-c.rs=20&-out.max=5",
+      "query": "B/vsx 47.042219+40.955647 r=20as",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "Algol (bet Per, B/vsx)"
+    },
+    "vizier_vsx_A": {
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "info_errors": [],
+      "n_rows": 1,
+      "has_hit": true,
+      "resp_sha256": "13e18988315d161df39c14dee67c0192ce300ee650b33d4b00354f3fe0e5656f",
+      "rows": [
+        {
+          "OID": "3600092",
+          "Name": "Gaia DR3 668547707285277440",
+          "V": "0",
+          "RAJ2000": "117.99071",
+          "DEJ2000": "18.12646",
+          "Type": "ROT",
+          "l_max": "",
+          "max": "13.000",
+          "u_max": "",
+          "n_max": "G",
+          "f_min": "",
+          "l_min": "",
+          "min": "13.020",
+          "u_min": "",
+          "n_min": "G",
+          "l_Period": "",
+          "Period": "",
+          "u_Period": "",
+          "Sp": "K"
+        }
+      ],
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B/vsx&-c=117.990717+18.126459&-c.rs=20&-out.max=5",
+      "query": "B/vsx 117.990717+18.126459 r=20as",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "TIC 63082902 (B/vsx)"
+    },
+    "vizier_vsx_B": {
+      "http_status": 200,
+      "semantic_status": "ok_zero",
+      "info_errors": [],
+      "n_rows": 0,
+      "has_hit": false,
+      "resp_sha256": "525d6c19ebb5a5e2fe99a2f3f61497ab52ec5f93c58d9f097cc4fee6a0a8b753",
+      "rows": [],
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B/vsx&-c=102.073642-33.017858&-c.rs=20&-out.max=5",
+      "query": "B/vsx 102.073642-33.017858 r=20as",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "TIC 52869343 (B/vsx)"
+    }
+  },
+  "open_literature_searches": {
+    "arxiv_open_B_ids": {
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A52869343+OR+all%3A5583084926455785728&max_results=10",
+      "query": "all:52869343 OR all:5583084926455785728",
+      "utc": "2026-12-19T02:15:15Z",
+      "http_status": 200,
+      "semantic_status": "ok_zero",
+      "n_rows": 0,
+      "has_hit": false,
+      "resp_sha256": "81287cd414e1f2bcefdae798d97738d5b64ab9ec9cd402d7614c010ecb27803d",
+      "matched_items": []
+    },
+    "arxiv_open_A_ids": {
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A63082902+OR+all%3A668547707285277440&max_results=10",
+      "query": "all:63082902 OR all:668547707285277440",
+      "utc": "2026-12-19T02:15:15Z",
+      "http_status": 200,
+      "semantic_status": "ok_zero",
+      "n_rows": 0,
+      "has_hit": false,
+      "resp_sha256": "c2fd2c5f10905df031e80106a7ba4b5ace364796b54c8613b2a64e66fc7292f2",
+      "matched_items": []
+    },
+    "arxiv_open_self_lensing_recent25": {
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22self-lensing%22+AND+cat%3Aastro-ph.%2A&sortBy=submittedDate&sortOrder=descending&max_results=25",
+      "query": "all:\"self-lensing\" AND cat:astro-ph.*",
+      "utc": "2026-12-19T02:15:15Z",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "n_rows": 25,
+      "has_hit": true,
+      "resp_sha256": "88a3737a4a43c64fab14abf335a05b25eac5f7b1c745b341e32c804708f3c5d6",
+      "matched_items": [
+        {
+          "id": "http://arxiv.org/abs/2612.19298v1",
+          "title": "A Self-lensing White Dwarf in a Gaia Astrometric Binary",
+          "published": "2026-12-11T19:22:42Z",
+          "first_authors": [
+            "D. M. Rowan"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.16695v1",
+          "title": "The Brightest Self-Lensing Binaries Identified with Gaia DR4 and TESS",
+          "published": "2026-12-10T12:59:25Z",
+          "first_authors": [
+            "Hajime Kawahara",
+            "Takato Tokuno",
+            "Kento Masuda"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.04495v1",
+          "title": "Realistic Lightcurves and Observability of Quasars and Supermassive Black Hole Binaries in LSST",
+          "published": "2026-12-02T19:00:03Z",
+          "first_authors": [
+            "Edyn Davies",
+            "Maria Charisi",
+            "Daniel D'Orazio"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2611.02645v1",
+          "title": "Self-lensing of electromagnetic counterparts to extreme mass ratio inspirals",
+          "published": "2026-11-02T07:07:48Z",
+          "first_authors": [
+            "Ruwen Zhou",
+            "Zhen Pan"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2610.37052v1",
+          "title": "Self lensing in BH-NS binaries as progenitors for periodically repeating Fast Radio Bursts",
+          "published": "2026-10-27T11:22:14Z",
+          "first_authors": [
+            "L. E. Rodr\u00edguez",
+            "M. Cruces",
+            "G. Voisin"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2610.30203v2",
+          "title": "Confirming candidate self-lensing binary detections with radial velocity measurements",
+          "published": "2026-10-21T11:30:19Z",
+          "first_authors": [
+            "Adam McMaster",
+            "Madeline-Mai Ward",
+            "Hugh J. Dickinson"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2609.21708v1",
+          "title": "COBALT-BLUE: a fast and accurate model for gravitational self-lensing binary systems",
+          "published": "2026-09-18T12:44:54Z",
+          "first_authors": [
+            "Danny J. Dixon",
+            "Adam Ingram",
+            "Matthew J. Middleton"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2606.19320v1",
+          "title": "GRMHD and GRRT Simulations of Black Hole Accretion: Flares, Precession, and Complex Spacetimes",
+          "published": "2026-06-17T17:47:45Z",
+          "first_authors": [
+            "Hong-Xuan Jiang"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2605.09037v2",
+          "title": "Exploring the faint limit of the ESA PLATO space mission: A case study of extragalactic research with the self-lensing supermassive black hole binary candidate, Spikey",
+          "published": "2026-05-09T16:22:50Z",
+          "first_authors": [
+            "Nicholas Jannsen",
+            "Pablo Huijse",
+            "Kevin Park"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2604.12705v1",
+          "title": "Self-Lensing Signals in Binary Systems Containing White Dwarfs with Neutron star or Stellar-mass Black hole Companions",
+          "published": "2026-04-14T13:18:20Z",
+          "first_authors": [
+            "Sedighe Sajadian",
+            "Man Ho Chan"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2603.12386v2",
+          "title": "Gravitational self-lensing of Fast Radio Bursts in neutron star magnetospheres: II. Applications to strong repeaters and the CHIME population",
+          "published": "2026-03-12T19:00:08Z",
+          "first_authors": [
+            "Riccardo La Placa",
+            "Simone Dall'Osso",
+            "Luigi Stella"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2603.10792v2",
+          "title": "Electromagnetic Signatures of Supermassive Binary Black Holes: Synchrotron, Self-Lensing Flares, and Jet Precession",
+          "published": "2026-03-11T14:03:08Z",
+          "first_authors": [
+            "Hong-Xuan Jiang",
+            "Xinyu Li",
+            "Jing-Ze Xia"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2512.08898v3",
+          "title": "Self-lensing of moving gravitational-wave sources can break the microlensing crossing timescale degeneracy",
+          "published": "2025-12-09T18:38:47Z",
+          "first_authors": [
+            "Helena Ubach"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2512.08427v1",
+          "title": "Self-lensing flares from black hole binaries V: systematic searches in LSST",
+          "published": "2025-12-09T09:55:42Z",
+          "first_authors": [
+            "Kevin Park",
+            "Zoltan Haiman",
+            "Chengcheng Xin"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2510.02751v2",
+          "title": "Self-lensing binaries in globular clusters -- predictions for ELT",
+          "published": "2025-10-03T06:31:17Z",
+          "first_authors": [
+            "Grzegorz Wiktorowicz",
+            "Matthew Middleton",
+            "Mirek Giersz"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2509.11726v1",
+          "title": "Self-lensing binaries as probes of Supernova physics",
+          "published": "2025-09-15T09:29:00Z",
+          "first_authors": [
+            "Grzegorz Wiktorowicz",
+            "Matthew Middleton",
+            "Aleksandra Olejak"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2509.05400v1",
+          "title": "A critical analysis of the recent OGLE limits on stellar mass primordial black holes in the halo of the Milky Way",
+          "published": "2025-09-05T15:37:25Z",
+          "first_authors": [
+            "M. R. S. Hawkins",
+            "J. Garc\u00eda-Bellido"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2506.14868v2",
+          "title": "Gravitational waves from b-EMRIs: Doppler shift and beaming, resonant excitation, helicity oscillations and self-lensing",
+          "published": "2025-06-17T18:00:00Z",
+          "first_authors": [
+            "Jo\u00e3o S. Santos",
+            "Vitor Cardoso",
+            "Jos\u00e9 Nat\u00e1rio"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2505.04794v3",
+          "title": "Constraining the environment of compact binary mergers with self-lensing signatures",
+          "published": "2025-05-07T20:46:12Z",
+          "first_authors": [
+            "Helena Ubach",
+            "Mark Gieles",
+            "Jordi Miralda-Escud\u00e9"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2504.06349v2",
+          "title": "Testing compact massive black hole binary candidates through multi-epoch spectroscopy",
+          "published": "2025-04-08T18:00:14Z",
+          "first_authors": [
+            "Lorenzo Bertassi",
+            "Erika Sottocorno",
+            "Fabio Rigamonti"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2501.06498v1",
+          "title": "Study Self-lensing/Eclipsing Signals in Edge-on Double White-Dwarf Systems",
+          "published": "2025-01-11T10:22:49Z",
+          "first_authors": [
+            "Sedighe Sajadian"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2410.13939v2",
+          "title": "A search for self-lensing binaries with TESS and constraints on their occurrence rate",
+          "published": "2024-10-17T18:00:05Z",
+          "first_authors": [
+            "Natsuko Yamaguchi",
+            "Kareem El-Badry",
+            "Nicholas M. Sorabella"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2410.04550v1",
+          "title": "Finite-Lens Effect on Self-Lensing in detached White Dwarfs-Main Sequence Binary Systems",
+          "published": "2024-10-06T17:00:46Z",
+          "first_authors": [
+            "Sedighe Sajadian",
+            "Hossein Fatheddin"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2409.12441v1",
+          "title": "Simulating Self-Lensing and Eclipsing Signals due to Detached Compact Objects in the TESS Light Curves",
+          "published": "2024-09-19T03:48:57Z",
+          "first_authors": [
+            "Sedighe Sajadian",
+            "Niayesh Afshordi"
+          ]
+        },
+        {
+          "id": "http://arxiv.org/abs/2409.11209v1",
+          "title": "Evidence for gravitational self-lensing of the central supermassive black hole binary in the Seyfert galaxy NGC 1566",
+          "published": "2024-09-17T14:03:07Z",
+          "first_authors": [
+            "Wolfram Kollatschny",
+            "Doron Chelouche"
+          ]
+        }
+      ]
+    },
+    "zenodo_open_all_4_ids": {
+      "url": "https://zenodo.org/api/records?q=%2263082902%22+OR+%2252869343%22+OR+%22668547707285277440%22+OR+%225583084926455785728%22&size=25",
+      "query": "\"63082902\" OR \"52869343\" OR \"668547707285277440\" OR \"5583084926455785728\"",
+      "utc": "2026-12-19T02:15:15Z",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "total_hits_reported": 2,
+      "n_rows": 2,
+      "has_hit": true,
+      "resp_sha256": "e17e4e3cb7b1da4827262f49327e53e384dda80c449a9d773e77177f65526821",
+      "matched_items": [
+        {
+          "id": 25082060,
+          "doi": "10.5281/zenodo.25082060",
+          "title": "A cross-modal anomaly search of 98,000 Gaia DR4 stars, and why most apparent ultra-metal-poor RVS stars are flagged binary-star fits (AS-022)",
+          "publication_date": "2026-12-11"
+        },
+        {
+          "id": 25338322,
+          "doi": "10.5281/zenodo.25338322",
+          "title": "Research note: Gaia DR4 5583084926455785728 - Sun-like star with an unseen 1.3-solar-mass companion, nature open",
+          "publication_date": "2026-12-17"
+        }
+      ]
+    },
+    "zenodo_open_sl_tess_2026": {
+      "url": "https://zenodo.org/api/records?q=%28%22self-lensing%22+AND+TESS%29+AND+publication_date%3A%5B2026-01-01+TO+2026-12-19%5D&size=25",
+      "query": "(\"self-lensing\" AND TESS) AND publication_date:[2026-01-01 TO 2026-12-19]",
+      "utc": "2026-12-19T02:15:15Z",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "total_hits_reported": 10,
+      "n_rows": 10,
+      "has_hit": true,
+      "resp_sha256": "2edb892d02c8bd3190fbd0953a14a58081226f9357288c63ca4f443695b40365",
+      "matched_items": [
+        {
+          "id": 24881117,
+          "doi": "10.5281/zenodo.24881117",
+          "title": "Replication Data and Code for: CD-56 1162 (TIC 382044802): The Brightest Repeating Self-Lensing and Doppler-Beaming Massive White Dwarf Binary",
+          "publication_date": "2026-12-06"
+        },
+        {
+          "id": 19508510,
+          "doi": "10.5281/zenodo.19508510",
+          "title": "Software developed for the manuscript \"Self-Lensing Signals in Binary Systems Containing White Dwarfs with Neutron star or Stellar-mass Black hole Companions\"\"",
+          "publication_date": "2026-04-11"
+        },
+        {
+          "id": 25073659,
+          "doi": "10.5281/zenodo.25073659",
+          "title": "HajimeKawahara/GaiaTessSLB: GaiaTessSLB v1.0.0",
+          "publication_date": "2026-12-10"
+        },
+        {
+          "id": 24831894,
+          "doi": "10.5281/zenodo.24831894",
+          "title": "Code and results for: TESS Photometry of Gaia BH4: Ellipsoidal Variation, Doppler Beaming, and a Search for Self-lensing",
+          "publication_date": "2026-12-04"
+        },
+        {
+          "id": 24963107,
+          "doi": "10.5281/zenodo.24963107",
+          "title": "Reproduction package for the self-lensing white dwarf binary CPD-76 472",
+          "publication_date": "2026-12-08"
+        },
+        {
+          "id": 25017597,
+          "doi": "10.5281/zenodo.25017597",
+          "title": "8-year TESS self-lensing search of Gaia DR4 dark-companion orbits: a null result, an ephemeris test, and eclipsing low-mass companions in nss_masses (AS-008)",
+          "publication_date": "2026-12-09"
+        },
+        {
+          "id": 24987204,
+          "doi": "10.5281/zenodo.24987204",
+          "title": "Reproduction archive: A Self-lensing Binary with a 1.0 Msun White Dwarf Candidate in a 21.7 Day Orbit from Gaia DR4 and TESS",
+          "publication_date": "2026-12-08"
+        },
+        {
+          "id": 24284607,
+          "doi": "10.5281/zenodo.24284607",
+          "title": "A self-lensing binary candidate at a Gaia-predicted conjunction: TIC 92198581 (one TESS pulse; candidate, not confirmed)",
+          "publication_date": "2026-11-16"
+        },
+        {
+          "id": 25167080,
+          "doi": "10.5281/zenodo.25167080",
+          "title": "When Gaia's Black Holes Line Up With Their Stars: Predicted Self-Lensing Times",
+          "publication_date": "2026-12-13"
+        },
+        {
+          "id": 24505735,
+          "doi": "10.5281/zenodo.24505735",
+          "title": "Reproduction archive: A Self-lensing White Dwarf 123 pc Away: TESS Pulses and Occultations in the Gaia Astrometric Binary TIC 272090787",
+          "publication_date": "2026-11-24"
+        }
+      ]
+    },
+    "crossref_open_B_id": {
+      "url": "https://api.crossref.org/works?query=5583084926455785728&rows=5",
+      "query": "5583084926455785728",
+      "utc": "2026-12-19T02:15:15Z",
+      "http_status": 200,
+      "semantic_status": "ok_zero",
+      "n_rows": 0,
+      "has_hit": false,
+      "resp_sha256": "abd688fd000644f28b9b969dcf07e2a876cc3e7d423ad8a5ce92a57764059b6f",
+      "matched_items": []
+    }
+  },
+  "openalex_bib_supplement": {
+    "pos_ctrl_KOI3278": {
+      "url": "https://api.openalex.org/works?search=%22KOI-3278%22&per-page=10",
+      "query": "\"KOI-3278\"",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "KOI-3278",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "count": 55,
+      "n_rows_returned": 10,
+      "resp_sha256": "6fc33c2f698b635a57b418fa71d41361596a44c80c85896d607505ae268ab85e",
+      "matched_items": [
+        {
+          "id": "https://openalex.org/W2085778635",
+          "doi": "https://doi.org/10.1126/science.1251999",
+          "title": "KOI-3278: A Self-Lensing Binary Star System",
+          "publication_year": 2014
+        },
+        {
+          "id": "https://openalex.org/W2030732814",
+          "doi": "https://doi.org/10.1051/0004-6361/201424430",
+          "title": "The evolution of the self-lensing binary KOI-3278: evidence of extra energy sources during CE evolution",
+          "publication_year": 2014
+        },
+        {
+          "id": "https://openalex.org/W2942287738",
+          "doi": "https://doi.org/10.3847/1538-4357/ab2649",
+          "title": "The Mass of the White Dwarf Companion in the Self-lensing Binary KOI-3278: Einstein versus Newton",
+          "publication_year": 2019
+        },
+        {
+          "id": "https://openalex.org/W3004854530",
+          "doi": null,
+          "title": "An Independent Dynamical Mass for the White Dwarf in the Self-Lensing Binary KOI-3278",
+          "publication_year": 2019
+        },
+        {
+          "id": "https://openalex.org/W4391462195",
+          "doi": "https://doi.org/10.1051/0004-6361/202449320",
+          "title": "Formation of long-period post-common-envelope binaries: II. Explaining the self-lensing binary KOI 3278",
+          "publication_year": 2024
+        },
+        {
+          "id": "https://openalex.org/W2018869169",
+          "doi": "https://doi.org/10.1126/science.1249403",
+          "title": "An Earth-Sized Planet in the Habitable Zone of a Cool Star",
+          "publication_year": 2014
+        },
+        {
+          "id": "https://openalex.org/W2785099035",
+          "doi": "https://doi.org/10.3847/1538-3881/aaaaaf",
+          "title": "Discovery of Three Self-lensing Binaries from Kepler",
+          "publication_year": 2018
+        },
+        {
+          "id": "https://openalex.org/W3000387293",
+          "doi": "https://doi.org/10.1017/s1743921320000915",
+          "title": "Four new self-lensing binaries from Kepler: Radial velocity characterization and astrophysical implications",
+          "publication_year": 2019
+        },
+        {
+          "id": "https://openalex.org/W2294127741",
+          "doi": "https://doi.org/10.3847/0004-637x/820/1/53",
+          "title": "DEGENERACY BETWEEN LENSING AND OCCULTATION IN THE ANALYSIS OF SELF-LENSING PHENOMENA",
+          "publication_year": 2016
+        },
+        {
+          "id": "https://openalex.org/W4302280754",
+          "doi": "https://doi.org/10.1093/mnras/stac2837",
+          "title": "The white dwarf binary pathways survey \u2013 VIII. A post-common envelope binary with a massive white dwarf and an active G-type secondary star",
+          "publication_year": 2022
+        }
+      ]
+    },
+    "target_A_TOI6936": {
+      "url": "https://api.openalex.org/works?search=%22TOI+6936%22+OR+%222M07515777%22&per-page=10",
+      "query": "\"TOI 6936\" OR \"2M07515777\"",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "TOI 6936 / 2M07515777",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "count": 2,
+      "n_rows_returned": 2,
+      "resp_sha256": "55e2511a35973d3e8826ac504eb1958f7100ba9caff26db28e806ae48be44078",
+      "matched_items": [
+        {
+          "id": "https://openalex.org/W7128784691",
+          "doi": "https://doi.org/10.3847/1538-3881/ae3b42",
+          "title": "A Not-so-compact Companion: Massive, Oversized White Dwarf in a Post-common-envelope Eclipsing Binary",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7236502213",
+          "doi": "https://doi.org/10.1038/s41586-026-11221-z",
+          "title": "An inspiral of a star inside a common envelope with its giant companion",
+          "publication_year": 2026
+        }
+      ]
+    },
+    "target_B_GaiaID": {
+      "url": "https://api.openalex.org/works?search=%225583084926455785728%22+OR+%22TIC+52869343%22&per-page=10",
+      "query": "\"5583084926455785728\" OR \"TIC 52869343\"",
+      "utc": "2026-12-19T02:15:15Z",
+      "control_identity": "5583084926455785728 / TIC 52869343",
+      "http_status": 200,
+      "semantic_status": "ok_hit",
+      "count": 3,
+      "n_rows_returned": 3,
+      "resp_sha256": "ef7fe2f5dc976939db734e5b0b129d4e79b14a5748a14e5a384fd08a42b4074b",
+      "matched_items": [
+        {
+          "id": "https://openalex.org/W7252709793",
+          "doi": "https://doi.org/10.5281/zenodo.25332320",
+          "title": "Research note: Gaia DR4 5583084926455785728 - Sun-like star with an unseen 1.3-solar-mass companion, nature open",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7247790904",
+          "doi": "https://doi.org/10.5281/zenodo.24930438",
+          "title": "A cross-modal anomaly search of 98,000 Gaia DR4 stars, and why most apparent ultra-metal-poor RVS stars are flagged binary-star fits (AS-022)",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7246472662",
+          "doi": "https://doi.org/10.5281/zenodo.24910216",
+          "title": "Four Bright or Southern Gaia DR4 Dwarfs with Dark Companions near and above the Chandrasekhar Mass",
+          "publication_year": 2026
+        }
+      ]
+    }
+  },
+  "prior_art_chronology": {
+    "TIC_63082902": [
+      {
+        "ref": "Motherway et al. (2026, arXiv:2601.14378v2)",
+        "scope": "Published 18-point APOGEE+NEID RV orbit, GALEX+optical SED (10,900+/-600 K, 1.54+/-0.07 Re), and PHOEBE fit (1.30+0.31/-0.25 Re) to secondary occultation TOI 6936.01 (TOI sheet depth 4218.7 ppm). No dedicated positive self-lensing pulse detection."
+      },
+      {
+        "ref": "SkyDex gaia-dr4-astrometric-eclipses (2026-12-11, tess_scan.csv row 408 / ranked_top1500.csv row 409)",
+        "scope": "Any-phase dip/bump scan in S44-46, S71-72 recording z_dip_any=5.95372 and z_bump_any=9.82855 at free phase (does not establish phase-locked recurrent conjunction pulses)."
+      },
+      {
+        "ref": "Pieck (2026-12-12, zenodo.25120376, allsky_nss_harvest.csv line 149)",
+        "scope": "Cataloged Gaia DR4 NSS solution."
+      },
+      {
+        "ref": "SciScape (0c7eca695c8dfeb9...), GAMS DR4 (G=13.03216), VSX (ROT), & SIMBAD (UCAC4 541-043811 / 2XMM J075157.7+180733)",
+        "scope": "Catalog entries & archival XMM-Newton X-ray association audited explicitly."
+      }
+    ],
+    "TIC_52869343": [
+      {
+        "ref": "Stahl (2026-12-07, zenodo.24910217, projectA_astrospectrosb1_vet3.csv line 2)",
+        "scope": "PRIOR TESS SELF-LENSING/ECLIPSE SEARCH using QLP S6, 7, 33, 34, 87 (predicted ~0.85 ppt; max pos SNR 5.692, neg 6.053, 95% null 6.580, 3-sigma UL 1.004 ppt). Concluded inconclusive."
+      },
+      {
+        "ref": "Russell (2026-12-09, zenodo.25017597, AS-008 v1.1.0, line 17)",
+        "scope": "PRIOR TESS SELF-LENSING SEARCH in POOL_B_NS_BH_WIDE across S6-S7 (3 windows; predicted 954.5 ppm, 3.45 h; best_pos_snr_cal=2.953, 5-sigma UL 3414.8 ppm; CLEAN_NON_ECLIPSING_UL; predicted BJD 2461410.931365)."
+      },
+      {
+        "ref": "Russell (2026-12-11, zenodo.25082060, AS-022)",
+        "scope": "Explicitly identified Gaia DR4 5583084926455785728 as a dark-companion candidate from Gaia DR4 orbit tables."
+      },
+      {
+        "ref": "Pieck (2026-12-12/16, zenodo.25120376 & 25260040)",
+        "scope": "Cataloged Gaia DR4 orbit; TESS query failed with timeout_10s, n_sectors=-1."
+      },
+      {
+        "ref": "Shahaf et al. (2026, arXiv:2612.15890) & GAMS DR4 (G=13.08023, p_ms=5.96e-34, p_tr=2.17e-4)",
+        "scope": "Included in Gaia DR4 compact-companion selection catalogs without TESS pulse detection."
+      },
+      {
+        "ref": "Mathur (2026-12-17, zenodo.25338322, g5583_numbers.csv)",
+        "scope": "Dark-companion inference M2_dark=1.33 [1.25, 1.41] Msun (95% CI 1.18-1.49; 1.28 with tentative parallax shift), nature explicitly open."
+      }
+    ],
+    "pillar_3_bh4_refs": "For Gaia 6081751760764752640 (TIC 245342563), prior photometry and conjunction predictions exist in Spergel (10.5281/zenodo.24831894) and SkyDex gaia-bh4-self-lensing-times.md."
+  }
+}

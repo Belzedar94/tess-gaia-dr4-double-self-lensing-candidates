@@ -1,0 +1,25 @@
+{
+  "tic_id": "272090787",
+  "source_id": "5213080743808714112",
+  "n_dedup_sectors": 28,
+  "runs": {
+    "gaia_period_79p566936": {
+      "period_d": 79.566936,
+      "n_unique_k": 11,
+      "mean_ppm": 260.8,
+      "err_ppm": 25.0,
+      "snr": 10.42,
+      "sym": 0.922,
+      "best_shift_h": 9.0
+    },
+    "published_period_79p603105": {
+      "period_d": 79.603105,
+      "n_unique_k": 11,
+      "mean_ppm": 721.7,
+      "err_ppm": 23.9,
+      "snr": 30.21,
+      "sym": 0.639,
+      "best_shift_h": -5.0
+    }
+  }
+}

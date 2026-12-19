@@ -1,0 +1,83 @@
+{
+  "freeze_utc": "2026-12-18T21:00:00Z",
+  "inclusion_rule": "Distinct stellar systems with published net-positive gravitational self-lensing pulses attributed to a compact companion in Kepler or TESS photometry (counted once per system; excludes net-negative transit-with-lensing systems such as KOI-256 at P=1.37865 d and unvetted single-pulse candidates).",
+  "kepler_slbs": [
+    {
+      "name": "KOI-3278",
+      "period_d": 88.1805,
+      "m2_msun": 0.63,
+      "m2_err_lo": 0.05,
+      "m2_err_hi": 0.05,
+      "ref": "Kruse & Agol (2014, arXiv:1404.4379)"
+    },
+    {
+      "name": "KIC 3835482 (SLB1)",
+      "period_d": 683.266,
+      "m2_msun": 0.62,
+      "m2_err_lo": 0.01,
+      "m2_err_hi": 0.01,
+      "ref": "Kawahara+2018; Masuda+2020 (arXiv:2001.04448)"
+    },
+    {
+      "name": "KIC 6233093 (SLB2)",
+      "period_d": 727.979,
+      "m2_msun": 0.61,
+      "m2_err_lo": 0.02,
+      "m2_err_hi": 0.02,
+      "ref": "Kawahara+2018; Masuda+2020 (arXiv:2001.04448)"
+    },
+    {
+      "name": "KIC 12254688 (SLB3)",
+      "period_d": 418.718,
+      "m2_msun": 0.56,
+      "m2_err_lo": 0.02,
+      "m2_err_hi": 0.02,
+      "ref": "Kawahara+2018; Masuda+2020; TESS pulses Sorabella+2024 (arXiv:2401.01477)"
+    },
+    {
+      "name": "KIC 8145411 (SLB4)",
+      "period_d": 455.83,
+      "m2_msun": 0.53,
+      "m2_err_lo": 0.01,
+      "m2_err_hi": 0.01,
+      "ref": "Masuda+2019; inner-triple WD mass revised to 0.53+/-0.01 Msun by Yamaguchi+2024 (arXiv:2405.00780)"
+    }
+  ],
+  "prior_tess_discovered_slbs": [
+    {
+      "name": "SLB5 (TIC 272090787)",
+      "period_d": 79.603105,
+      "m2_msun": 0.637,
+      "m2_err_lo": 0.046,
+      "m2_err_hi": 0.047,
+      "ref": "Kawahara+2026 (arXiv:2612.16695); Rowan+2026 (arXiv:2612.19298)"
+    },
+    {
+      "name": "SLB6 (TIC 382044802)",
+      "period_d": 21.705295,
+      "m2_msun": 1.04,
+      "m2_err_lo": 0.066,
+      "m2_err_hi": 0.064,
+      "ref": "Kawahara+2026 (arXiv:2612.16695)"
+    }
+  ],
+  "notes": {
+    "koi_256_caveat": "KOI-256 (Muirhead+2013, arXiv:1304.1165, P=1.37865 d) exhibits gravitational lensing that reduces a net-negative WD transit rather than a net-positive pulse.",
+    "tess_pulse_baseline_count": "Prior to this work, 2 SLBs were discovered via TESS (SLB5, SLB6) and at least 3 distinct systems had TESS-detected self-lensing pulses (adding Kepler SLB3 / KIC 12254688 via Sorabella+2024).",
+    "chandrasekhar_msun": 1.38
+  },
+  "contested_multi_pulse_candidates_excluded_from_comparator_set": [
+    {
+      "name": "KIC 7190639",
+      "period_d": 611.58,
+      "ref": "10.5281/zenodo.25112935",
+      "reason": "Three pulses reported with contested orbital concordance; held in a separate candidate category outside the 7 published net-positive compact-lens comparators (does not alter either the 21.705 d period minimum or 1.040 Msun mass maximum)."
+    },
+    {
+      "name": "TIC 92198581",
+      "period_d": null,
+      "ref": "10.5281/zenodo.24284607",
+      "reason": "Single unconfirmed pulse candidate."
+    }
+  ]
+}

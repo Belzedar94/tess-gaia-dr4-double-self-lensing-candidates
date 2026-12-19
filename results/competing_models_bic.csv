@@ -1,0 +1,20 @@
+target,model,k_shape_eff,k_ephem,k_params,chi2,dchi2_vs_null,dbic_vs_null,dbic_shape_only,param_note
+TIC_63082902,M0_Flat_Null,0,0,0,947.18,0.0,0.0,0.0,Null baseline
+TIC_63082902,M1_Agol_FE_DegWD_0p70Re,0,0,0,884.25,62.93,62.93,62.93,Fixed 0.70 Re WD at RV+occ ephemeris (15-sub numerical FE)
+TIC_63082902,M2p_Agol_FE_PHOEBE_1p30Re,0,0,0,894.73,52.45,52.45,52.45,Fixed 1.30 Re PHOEBE WD (15-sub numerical FE)
+TIC_63082902,M2_Agol_FE_Oversized_1p54Re,0,0,0,902.28,44.91,44.91,44.91,Fixed 1.54 Re SED WD (15-sub numerical FE)
+TIC_63082902,M2b_Agol_FE_NearPoint_0p01Re,0,0,0,881.06,66.12,66.12,66.12,Fixed 0.01 Re near-point (15-sub numerical FE)
+TIC_63082902,M3_Agol_FE_FreeAmp_FreePhase,2,0,2,871.56,75.62,61.89,61.89,Free scale + phase shift (9-sub numerical FE)
+TIC_63082902,M4_FRED_AnalyticFE_UnifiedRW,3,0,3,878.15,69.03,48.43,48.43,"Analytic FE FRED (amp, onset, tau)"
+TIC_63082902,M5_Gaussian_AnalyticFE_UnifiedRW,3,0,3,876.24,70.94,50.34,50.34,"Analytic FE Gaussian (amp, mu, sigma)"
+TIC_63082902,M6_Smooth_Quadratic_UnifiedRW,1,0,1,911.17,36.01,29.15,29.15,Projected quadratic has numerical rank=1 (linear wings annihilate constant+slope; 3 raw poly coeffs)
+TIC_63082902,M7_TwoHarmonic_UnifiedRW,4,0,4,944.43,2.76,-24.71,-24.71,Analytic sinc FE 2-harmonic orbital
+TIC_52869343,M0_Flat_Null,0,0,0,2157.41,0.0,0.0,0.0,Null baseline
+TIC_52869343,M1_Agol_FE_NearPoint_1p33Msun,0,2,2,2090.19,67.22,51.99,67.22,"Fixed 1.33 Msun 0.002 Re template + refined (P,T0) [15-sub numerical FE]"
+TIC_52869343,M2_Agol_FE_UMWD_1p33Msun_0p48Re,0,2,2,2090.86,66.55,51.32,66.55,"Fixed 1.33 Msun 0.48 Re UMWD template + refined (P,T0) [15-sub numerical FE]"
+TIC_52869343,M2b_Agol_FE_UMWD_1p27Msun_0p48Re,0,2,2,2092.68,64.72,49.5,64.72,"Fixed 1.27 Msun 0.48 Re UMWD template + refined (P,T0) [15-sub numerical FE]"
+TIC_52869343,M3_Agol_FE_FreeAmp_FreePhase,2,2,4,2084.58,72.83,42.38,57.6,"Free scale + phase shift + refined (P,T0) [9-sub numerical FE]"
+TIC_52869343,M4_FRED_AnalyticFE_UnifiedRW,3,2,5,2086.45,70.96,32.89,48.12,"Analytic FE FRED (amp, onset, tau) + shared refined (P,T0) windows"
+TIC_52869343,M5_Gaussian_AnalyticFE_UnifiedRW,3,2,5,2081.66,75.75,37.68,52.91,"Analytic FE Gaussian (amp, mu, sigma) + shared refined (P,T0) windows"
+TIC_52869343,M6_Smooth_Quadratic_UnifiedRW,1,2,3,2113.58,43.83,20.99,36.22,"Projected quadratic has numerical rank=1 (3 raw poly coeffs) + shared refined (P,T0) windows"
+TIC_52869343,M7_TwoHarmonic_UnifiedRW,4,2,6,2154.27,3.13,-42.55,-27.32,"Analytic sinc FE 2-harmonic orbital + shared refined (P,T0) windows"
